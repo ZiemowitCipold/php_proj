@@ -1,0 +1,11 @@
+W pliku odleglosci.txt znajdują się odległości miedzy miastami
+W pozostałych plikach, których nazwa jest imię i nazwisko kierowcy, znajdują się informacje odnośnie dowiezionego ładunku: O której godzinie, do jakiego miasta i ile kilogramów. Rozwiąż poniższe zadania:
+Zakładamy że rozładunek i załadunek nic nie trwają a kierowcy to roboty które pracują 24/7
+Wszystkie zadania wypisz na stronie w tabeli, ale polecam je robić w osobnych plikach php.
+1. O których godzinach dochodziło rozładunku/załadunku? Między 0-1, 1-2, 2-3, itd.
+2. A którego miasta zabrano najwięcej kilogramów a do którego zawieziono najwięcej.
+3. Czy któryś kierowca na jakieś trasie przekroczył średnią prędkość 100 km/h
+4. Który kierowca jest najszybszy każdego roku?
+5. Który kierowca ma najlepszy stosunek przewożonych kilogramów do czasu spędzonego w trasie każdego miesiąca?
+6* Wykorzystując tylko plik odległości - Jaka jest najkrótsza trasa która przechodzi przez wszystkie miasta raz i kończy tam gdzie zaczął?
+
